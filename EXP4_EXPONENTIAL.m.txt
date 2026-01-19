@@ -1,0 +1,26 @@
+clc;
+clear all;
+t = -2:0.01:5;
+n = -2:0.25:5;
+
+y1 = exp(t);
+y2 = exp(n);
+
+
+subplot(2,1,1);
+plot(t,y1);
+grid on;
+xlabel("t\rightarrow");
+ylabel("Amplitude\rightarrow");
+ylim([-2.1 150]);
+title("Continuous time exponential function");
+
+subplot(2,1,2);
+stem(n,y2);
+grid on;
+xlabel("n\rightarrow");
+ylabel("Amplitude\rightarrow");
+ylim([-2.1 150]);
+title("Discrete time exponential sequence");
+
+

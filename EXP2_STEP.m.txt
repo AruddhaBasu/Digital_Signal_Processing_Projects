@@ -1,0 +1,27 @@
+clc;
+clear all;
+t = -10:0.01:10;
+n = -10:10;
+
+y1 = zeros(size(t));
+y1(t>=0) = 1;
+y2 = zeros(size(n));
+y2(n>=0) = 1;
+
+subplot(2,1,1);
+plot(t,y1);
+grid on;
+xlabel("t\rightarrow");
+ylabel("Amplitude\rightarrow");
+ylim([-0.1 1.1]);
+title("Continuous time unit step function");
+
+subplot(2,1,2);
+stem(n,y2);
+grid on;
+xlabel("n\rightarrow");
+ylabel("Amplitude\rightarrow");
+ylim([-0.1 1.1]);
+title("Discrete time unit step sequence");
+
+

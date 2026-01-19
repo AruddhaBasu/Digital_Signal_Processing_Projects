@@ -1,0 +1,24 @@
+clc;
+clear all;
+t = -5:0.01:5;
+n = -5:0.25:5;
+
+y1 = sawtooth(pi*t);
+y2 = sawtooth(pi*n);
+
+
+subplot(2,1,1);
+plot(t,y1);
+grid on;
+xlabel("t\rightarrow");
+ylabel("Amplitude\rightarrow");
+ylim([-2 2]);
+title("Continuous time sawtooth function");
+
+subplot(2,1,2);
+stem(n,y2);
+grid on;
+xlabel("n\rightarrow");
+ylabel("Amplitude\rightarrow");
+ylim([-2 2]);
+title("Discrete time sawtooth sequence");
